@@ -3,5 +3,6 @@
 - [Getter Setter 를 쓰지 말아야하는 이유가 뭘까?](https://github.com/her0807/java-racingcar-precourse/wiki/Getter---Setter--%EB%A5%BC-%EC%93%B0%EC%A7%80-%EB%A7%90%EC%95%84%EC%95%BC%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0%EA%B0%80-%EB%AD%98%EA%B9%8C%3F)
 - [객체 지향적인 설계는 어떻게 할까?](https://github.com/her0807/java-racingcar-precourse/wiki/%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5%EC%A0%81%EC%9D%B8-%EC%84%A4%EA%B3%84%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%A0%EA%B9%8C%3F)
 - [자동차 게임 설계](https://github.com/her0807/java-racingcar-precourse/wiki/%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5%EC%A0%81%EC%9D%B8-%EC%9E%90%EB%8F%99%EC%B0%A8-%EA%B2%BD%EC%A3%BC-%EA%B2%8C%EC%9E%84-%EC%84%A4%EA%B3%84)
+- [의존성 주입이 뭘까? 왜 사용할까?](https://github.com/her0807/java-racingcar-precourse/wiki/%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A3%BC%EC%9E%85%EC%9D%B4-%EB%AD%98%EA%B9%8C%3F-%EC%99%9C-%EC%82%AC%EC%9A%A9%ED%95%A0%EA%B9%8C%3F)
 - [좋은 네이밍이란 무엇일까?](https://github.com/her0807/java-racingcar-precourse/wiki/%EC%A2%8B%EC%9D%80-%EB%84%A4%EC%9D%B4%EB%B0%8D%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%BC%EA%B9%8C%3F)
 - [스트림이 뭘까?](https://github.com/her0807/java-racingcar-precourse/wiki/%EC%8A%A4%ED%8A%B8%EB%A6%BC%EC%9D%B4-%EB%AD%98%EA%B9%8C%3F)
