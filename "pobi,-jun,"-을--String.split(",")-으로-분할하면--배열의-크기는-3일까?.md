@@ -187,7 +187,7 @@ String[] list = winners.split(",",-1);
 
 
 ## **참고**
-[String 공식 문서](https://docs.oracle.com/javase/9/docs/api/java/lang/String.html#split-java.lang.String-int-)
+- [String 공식 문서](https://docs.oracle.com/javase/9/docs/api/java/lang/String.html#split-java.lang.String-int-)
 
 
 
