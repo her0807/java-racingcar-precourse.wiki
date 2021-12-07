@@ -98,7 +98,7 @@ java.lang.Object
 
 ## printOutput()
 
-output 으로 얻게 된 데이터를 콘솔로 출력한다.
+output 으로 얻게 된 데이터를 출력한다.
 
 ```java
     protected final void printOutput() {
