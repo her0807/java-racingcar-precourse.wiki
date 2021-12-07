@@ -1,4 +1,5 @@
 ## 목차
+- [NsTest 클래스에 메서드를 파악해보자! ](https://github.com/her0807/java-racingcar-precourse/wiki/NsTest-%ED%81%B4%EB%9E%98%EC%8A%A4%EC%97%90-%EB%A9%94%EC%84%9C%EB%93%9C%EB%A5%BC-%ED%8C%8C%EC%95%85%ED%95%B4%EB%B3%B4%EC%9E%90.)
 - ["pobi, jun," 을 String.split(",") 으로 분할하면 배열의 크기는 3일까?](https://github.com/her0807/java-racingcar-precourse/wiki/%22pobi,-jun,%22-%EC%9D%84--String.split(%22,%22)-%EC%9C%BC%EB%A1%9C-%EB%B6%84%ED%95%A0%ED%95%98%EB%A9%B4--%EB%B0%B0%EC%97%B4%EC%9D%98-%ED%81%AC%EA%B8%B0%EB%8A%94-3%EC%9D%BC%EA%B9%8C%3F)
 - [Getter Setter 를 쓰지 말아야하는 이유가 뭘까?](https://github.com/her0807/java-racingcar-precourse/wiki/Getter---Setter--%EB%A5%BC-%EC%93%B0%EC%A7%80-%EB%A7%90%EC%95%84%EC%95%BC%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0%EA%B0%80-%EB%AD%98%EA%B9%8C%3F)
 - [객체 지향적인 설계는 어떻게 할까?](https://github.com/her0807/java-racingcar-precourse/wiki/%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5%EC%A0%81%EC%9D%B8-%EC%84%A4%EA%B3%84%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%A0%EA%B9%8C%3F)
