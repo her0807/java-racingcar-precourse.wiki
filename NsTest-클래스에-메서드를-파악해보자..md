@@ -1,5 +1,5 @@
 ## **NsTest 클래스?**
-`ApplicationTest` 테스트가 `상속` 받고 있는 `NsTest`가 뭘까?
+`ApplicationTest` 테스트가 `상속` 받고 있는 `NsTest`가 뭘까? 왜 추상 클래스일까?
 
 진행되는 전체적인 로직의 동작 원리가 궁금해졌다.
 
@@ -106,6 +106,18 @@ output 으로 얻게 된 데이터를 콘솔로 출력한다.
         System.out.println(output());
     }
 ```
+
+<br>
+
+## NsTest 클래스가 abstract 클래스인 이유
+
+내부를 살펴보면 runMain 만  abstract 메서드이다.
+
+내가 유추해본 추상화 클래스 인 이유는 실제 동작 내용은 변화 가능성이 낮기 때문에 고정 시켜 두고, 
+
+main 은 변경 가능성이 높아서 NsTest 를 상속받아 사용하는 클래스에서 구현하도록 해놓기 위해서가 아닌가 싶다.
+
+<br>
 
 ## **느낀점**
 
